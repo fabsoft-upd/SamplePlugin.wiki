@@ -453,12 +453,12 @@ public class NewUpdPlugin : BaseDeliveryWorkflow
 
 ## Refreshing the status
 
-## Marking classes for serialization
+## Marking additional classes for serialization
 
 Since all workflow plugins are required to be XML serializable/deserializable, any class that inherits a class defined by the API will automatically deserialized when necessary. However, there may become a point where a dependent class must also be deserializable. For this scenario, the class should implement the interface **IWizardSerializable**. There are no specific requirements for **IWizardSerializable** as it is only used to identify classes for deserialization.
 
 
-## Marking classes as deprecated
+## Deprecating Workflows/Modifiers/UserPrompts
 
 For backward compatibility, there may be a case where a class is desired to work with existing workflows, but should not allow a new workflow to be created with it. For this scenario, the class should implement the interface **IHideFromWizard**. There are no specific requirements for **IHideFromWizard** as it is only used to identify classes that should no longer appear in the wizard. They will continue to deserialize existing workflow configurations properly, but will avoid future configurations from being created.
 

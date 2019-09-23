@@ -55,10 +55,11 @@ To configure the properties available, the **BaseDeliveryWorkflow** class must b
 ```
 using XpsDriverWizard;
 using XpsDriverWizard.Wizard;
+using XpsDriverWizard.Wizard.Workflows_v1;
 using XpsDriverWizard.Wizard.Workflows_v1.Modifiers;
 using XpsDriverWizard.Wizard.Workflows_v1.Properties;
 
-public class NewUpdPlugin : XpsDriverWizard.Wizard.Workflows_v1.BaseDeliveryWorkflow
+public class NewUpdPlugin : BaseDeliveryWorkflow
 {
     public override List<BaseProperty> GetDefaultWorkflowProperties(string jobName, string printerName)
     {
@@ -105,7 +106,9 @@ using XpsDriverWizard;
 using XpsDriverWizard.Wizard;
 using XpsDriverWizard.Wizard.Workflows_v1.Modifiers;
 using XpsDriverWizard.Wizard.Workflows_v1.Properties;
-public class FaxNumberFilter : XpsDriverWizard.Wizard.Workflows_v1.Modifiers.BasePropertyModifier
+
+[Serializable]
+public class FaxNumberFilter : BasePropertyModifier
 {
     public override bool CanConfigure { get { return false; } }
 
@@ -144,6 +147,86 @@ public class FaxNumberFilter : XpsDriverWizard.Wizard.Workflows_v1.Modifiers.Bas
     {
         //Nothing to Configure
         return true;
+    }
+}
+```
+
+***
+
+**Sample inherited **BasePropertyModifier** used to create a **AppendRightStringModifier** modifier:**
+
+This sample modifier appends a text to the right of the original value. The text to be appended is determined during the workflow configuration. As this filter requires configuration, the **CanConfigure** property returns true, and the **Configure** method prompts for the required input.
+
+```
+using XpsDriverWizard;
+using XpsDriverWizard.Wizard;
+using XpsDriverWizard.Wizard.Workflows_v1.Modifiers;
+using XpsDriverWizard.Wizard.Workflows_v1.Properties;
+
+[Serializable]
+public class AppendRightStringModifier : BasePropertyModifier
+{
+    public string AppendString { get; set; } = "";
+    public override string DetailedDescription
+    {
+        get
+        {
+            return "Append '" + AppendString + "' to the Right";
+        }
+    }
+    public override string Description
+    {
+        get
+        {
+            return "Append text to right of string";
+        }
+    }
+    public override BasePropertyModifier Clone()
+    {
+        AppendRightStringModifier tmp = new AppendRightStringModifier();
+        tmp.AppendString = this.AppendString;
+        tmp.IsConfigured = this.IsConfigured;
+        return tmp;
+    }
+    public AppendRightStringModifier() : base()
+    {
+
+    }
+    public AppendRightStringModifier(string appendString) : base()
+    {
+        AppendString = appendString;
+    }
+    public override bool CanConfigure
+    {
+        get
+        {
+            return true;
+        }
+    }
+    public override bool Configure(System.Windows.Window parent, string sampleInput)
+    {
+        TextInputDialogWpf tid = new TextInputDialogWpf(parent);
+        tid.Title = "Append text to right of string";
+        tid.Message = "Please enter the text that you would like to append to the right of the value: " + "\r\n" + sampleInput;
+        tid.Value = AppendString;
+
+        if (tid.ShowDialog().Value)
+        {
+            AppendString = tid.Value;
+
+            IsConfigured = true;
+            return true;
+        }
+
+        return false;
+    }
+    public override string ApplyModifier(string data)
+    {
+        if (data != null)
+        {
+            return data + AppendString;
+        }
+        return data;
     }
 }
 ```

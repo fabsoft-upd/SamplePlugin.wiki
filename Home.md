@@ -10,7 +10,7 @@ Product documentation (not including the API) is available at: [FabSoft - Produc
 
 * The API requires that the FabSoft UPD product is installed on your system. 
   * [FabSoft UPD Product Page and Download Link](https://www.fabsoft.com/Products/universal-print-driver.html)
-* The FabSoft UPD requires Windows 8, 8.1, or 10.
+* The FabSoft UPD product requires Windows 8, 8.1, or 10.
 * The FabSoft UPD product requires an evaluation key or a license key.
 
 ***

@@ -237,7 +237,7 @@ public class AppendRightStringModifier : BasePropertyModifier
 
 ## Submitting the printed document
 
-To configure the properties available, the **BaseDeliveryWorkflow** class must be inherited and the **ServiceSubmit** method must be overridden. This method will return a **SubmissionStatus**. 
+To configure the properties available, the **BaseDeliveryWorkflow** class must be inherited and the **ServiceSubmit** method must be overridden. This method will return a **SubmissionStatus** that indicates the success or failed details. It also determines if the status requires refreshing. To submit the document, a **DocumentRenderer** is used to render the output file (PDF/XPS/TIFF/WORD/etc.). It can also use the properties created by the **GetDefaultWorkflowProperties** as well as user created properties to route the document to the corresponding destination.
 
 
 ***
@@ -263,7 +263,7 @@ public class NewUpdPlugin : BaseDeliveryWorkflow
 
             BaseProperty username = null;
             BaseProperty password = null;
-            AnyInputSourceProperty destination = null;
+            BaseProperty destination = null;
             OutputImageTypeProperty outputImageType = null;
             
             if (!GetProperty("username", out username, false) || username == null)
@@ -318,7 +318,6 @@ public class NewUpdPlugin : BaseDeliveryWorkflow
                     {
                         status.Result = true;
                         status.Message = "Successfully Submitted";
-                        status.NextStatusRefresh = DateTime.Now.AddSeconds(30);
                         status.StatusCode = 0;
                         status.LogDetails = "Submitted Document with ID: " + jobId + "\r\n";
                     }

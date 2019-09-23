@@ -53,38 +53,38 @@ To configure the properties available, the 'GetDefaultWorkflowProperties' method
 **Sample overloaded GetDefaultWorkflowProperties:**
 
 ```
-    using XpsDriverWizard;
-    using XpsDriverWizard.Wizard;
-    using XpsDriverWizard.Wizard.Workflows_v1.Modifiers;
-    using XpsDriverWizard.Wizard.Workflows_v1.Properties;
+using XpsDriverWizard;
+using XpsDriverWizard.Wizard;
+using XpsDriverWizard.Wizard.Workflows_v1.Modifiers;
+using XpsDriverWizard.Wizard.Workflows_v1.Properties;
 
-    public class NewUpdPlugin : XpsDriverWizard.Wizard.Workflows_v1.BaseDeliveryWorkflow
+public class NewUpdPlugin : XpsDriverWizard.Wizard.Workflows_v1.BaseDeliveryWorkflow
+{
+    public override List<BaseProperty> GetDefaultWorkflowProperties(string jobName, string printerName)
     {
-        public override List<BaseProperty> GetDefaultWorkflowProperties(string jobName, string printerName)
-        {
-            return new List<BaseProperty> {
-                        new PrinterOutputProperty("Printer", "Printer")
-                        {
-                            JobName = jobName,
-                            PrintEnabled = false,
-                            UserGenerated = false,
-                            IsConfigured = true
-                        },
-                        new StaticTextProperty("username", "Username")
-                        {
-                            CanHaveUserInteraction = false
-                        },
-                        new StaticPasswordProperty("password", "Password")
-                        {
-                            CanHaveUserInteraction = false
-                        },
-                        new AnyInputSourceProperty("destination", "Destination")
-                        {
-                            CanHaveUserInteraction = true,
-                        }
-            }
+        return new List<BaseProperty> {
+                    new PrinterOutputProperty("Printer", "Printer")
+                    {
+                        JobName = jobName,
+                        PrintEnabled = false,
+                        UserGenerated = false,
+                        IsConfigured = true
+                    },
+                    new StaticTextProperty("username", "Username")
+                    {
+                        CanHaveUserInteraction = false
+                    },
+                    new StaticPasswordProperty("password", "Password")
+                    {
+                        CanHaveUserInteraction = false
+                    },
+                    new AnyInputSourceProperty("destination", "Destination")
+                    {
+                        CanHaveUserInteraction = true,
+                    }
         }
     }
+}
 ```
 
 ## Creating a custom filter to clean data

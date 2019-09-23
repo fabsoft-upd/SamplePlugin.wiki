@@ -20,7 +20,11 @@ This documentation will cover some of the methods available in the API. Using th
 
 To configure the properties available, the 'GetDefaultWorkflowProperties' method must be overridden. This method will return a list of 'BaseProperty'. There are several types of 'BaseProperty' that display different options during setup.
 
-Available property types:
+
+***
+
+
+**Available property types:**
 
 * Static Input Properties
   * StaticNumberProperty - Prompts for a number during configuration.
@@ -44,7 +48,11 @@ Available property types:
   * OptionallyConcatenatePropertyCollection - Allows 1 or more properties to be grouped together. During configuration, it is decided whether it will contain more than 1 property and concatenates them automatically.
 
 
-`
+***
+
+**Sample overloaded GetDefaultWorkflowProperties:**
+
+```
     using XpsDriverWizard;
     using XpsDriverWizard.Wizard;
     using XpsDriverWizard.Wizard.Workflows_v1.Modifiers;
@@ -77,7 +85,7 @@ Available property types:
             }
         }
     }
-`
+```
 
 ## Creating a custom filter to clean data
 

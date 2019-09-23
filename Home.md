@@ -7,7 +7,7 @@ Product documentation (not including the API) is available at: [FabSoft - Produc
 This documentation will cover some of the methods available in the API. Using these capabilities, the API will allow you to:
 
 * [Create the properties available in the workflow.](#Creating-the-properties-available-in-the-workflow)
-* [Create a custom filter to clean data.](#Creating-a-custom-filter-to-clean-data)
+* [Create a custom filter to clean data.](#Creating-a-custom-modifier-to-alter-data)
 * [Prompt the user for information.](#Prompting-the-user-for-information)
 * [Submit the printed document to a back-end location/service.](#Submitting-the-printed-document)
 * [Refresh the status (For scenarios where the status is not available at the time of submission).](#Refreshing-the-status)
@@ -18,7 +18,7 @@ This documentation will cover some of the methods available in the API. Using th
 
 ## Creating the properties available in the workflow
 
-To configure the properties available, the 'GetDefaultWorkflowProperties' method must be overridden. This method will return a list of 'BaseProperty'. There are several types of 'BaseProperty' that display different options during setup.
+To configure the properties available, the **BaseDeliveryWorkflow** class must be inherited and the **GetDefaultWorkflowProperties** method must be overridden. This method will return a list of **BaseProperty**. There are several types of **BaseProperty** that display different options during setup.
 
 
 ***
@@ -87,7 +87,66 @@ public class NewUpdPlugin : XpsDriverWizard.Wizard.Workflows_v1.BaseDeliveryWork
 }
 ```
 
-## Creating a custom filter to clean data
+## Creating a custom modifier to alter data
+
+Modifiers are used to alter the resulting data either gathered by the document or entered by the user. This can be useful for removing unwanted characters, appending required strings, or any other alterations required. Many common modifiers are included within the product by default. However, if necessary, custom ones may be created.
+
+To create a custom modifier, the **BasePropertyModifier** class must be inherited. The required properties and methods must then be populated for the desired result.
+
+
+***
+
+**Sample inherited **BasePropertyModifier** used to create a **FaxNumberFilter** modifier:**
+
+This sample modifier removes any character that is not numeric, '-', '+', or '.'. As this filter has nothing to configure, the **CanConfigure** property returns false, and the **Configure** method contains no logic.
+
+```
+using XpsDriverWizard;
+using XpsDriverWizard.Wizard;
+using XpsDriverWizard.Wizard.Workflows_v1.Modifiers;
+using XpsDriverWizard.Wizard.Workflows_v1.Properties;
+public class FaxNumberFilter : XpsDriverWizard.Wizard.Workflows_v1.Modifiers.BasePropertyModifier
+{
+    public override bool CanConfigure { get { return false; } }
+
+    public override string Description { get { return "Fax Number Filter"; } }
+
+    public override string DetailedDescription { get { return "Fax Number Filter"; } }
+
+    private static List<char> _PermittedText = new List<char> { '0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '-', '+', '.' };
+
+    public FaxNumberFilter()
+    {
+        this.IsConfigured = true;
+    }
+
+    public override string ApplyModifier(string data)
+    {
+        string filteredData = "";
+        foreach (char c in data)
+        {
+            if (_PermittedText.Contains(c))
+            {
+                filteredData += c;
+            }
+        }
+        return filteredData.Trim();
+    }
+
+    public override BasePropertyModifier Clone()
+    {
+        FaxNumberFilter newModifier = new FaxNumberFilter();
+        newModifier.IsConfigured = this.IsConfigured;
+        return newModifier;
+    }
+
+    public override bool Configure(Window parent, string sampleInput)
+    {
+        //Nothing to Configure
+        return true;
+    }
+}
+```
 
 ## Prompting the user for information
 

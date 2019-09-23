@@ -6,6 +6,15 @@ Product documentation (not including the API) is available at: [FabSoft - Produc
 
 ## Getting Started
 
+To begin using the API:
+1. A Visual Studio solution should be created. 
+2. Within the solution, a project of type **Class Library** should be added. 
+3. As the samples provided here are written in C#, C# would be recommended for simplicity. However, VB.NET could also be used.
+4. A reference must be added to the project to the file **"C:\Program Files\FabSoft-Driver\Driver_Service\Plugins\FsUpdApi.dll"**
+5. A new class can then be added to the project.
+6. Specify that the new class inherits the API's **BaseDeliveryWorkflow** class. 
+   * For example: `public class NewUpdPlugin : BaseDeliveryWorkflow`
+7. Begin configuring the required properties and methods to build the workflow. Refer the the detailed sections of the documentation for further details and examples.
 
 # API Samples
 

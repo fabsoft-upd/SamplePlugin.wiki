@@ -32,6 +32,33 @@ To configure the properties available, the **BaseDeliveryWorkflow** class must b
 
 ***
 
+## Workflow Property Options
+
+Some Properties have specific options available to them. Below is an overview of these options:
+
+* All Properties
+  * bool CanHaveModifiers (Default = false) - Determines if the property can have modifiers applied to it.
+  * bool CanHaveUserInteraction (Default = false) - Determines if the property can have user interaction applied to it.
+  * bool IsRequired (Default = true) - Determines if the property is required when configuring the workflow.
+  * bool IsConfigured (Default = false) - Determines if the property is currently configured.
+  * bool CanBeRemoved (Default = false) - Determines if the property can be removed when configuring the workflow.
+  * bool UserGenerated (Default = false) - Determines if the property was added by the user while configuring the workflow.
+  * bool IncludeInSubmission (Default = true) - Determines if the property is passed to the **GenerateMetadata** method when implementing the **BaseMetadataWorkflow** class.
+  * List<BasePropertyModifier> Modifiers (Default = null) - The currently configured Modifiers
+  * UserPromptBase PromptProperty (Default = null) - The currently configured User Prompt
+  * CanReset (Default = false) - Determines if the property can be reset while configuring the workflow.
+  * Visible - The visible description of the property when configuring the workflow.
+  * Name - The internal name of the property. This can be used to retrieve a property during the document submission.
+
+* AnyInputSourceProperty
+  * AllowStaticText (Default = true) - Determines if the property allows static text as an option while configuring the workflow.
+  * AllowDynamicVariable (Default = true) - Determines if the property allows dynamic variables as an option while configuring the workflow.
+  * AllowTextSelection (Default = true) - Determines if the property allows document text as an option while configuring the workflow.
+  * Concatenate (Default = Optionally. Available Options: Never/Always/Optionally) - Determines how this property should be automatically wrapped by a **OptionallyConcatenatePropertyCollection** collection.
+
+
+***
+
 **Sample overloaded GetDefaultWorkflowProperties:**
 
 ```

@@ -12,6 +12,8 @@ This documentation will cover some of the methods available in the API. Using th
 * [Submit the printed document to a back-end location/service.](#Submitting-the-printed-document)
 * [Refresh the status (For scenarios where the status is not available at the time of submission).](#Refreshing-the-status)
 
+**Note: All classes that implement a class from the API must be Xml Serializable**
+
 # API Samples
 
 ## Getting Started

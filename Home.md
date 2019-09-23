@@ -17,13 +17,14 @@ This documentation will cover some of the methods available in the API. Using th
 * [Submit the printed document to a back-end location/service.](1.2-Submitting-the-printed-document)
 * [Refresh the status (For scenarios where the status is not available at the time of submission).](1.3-Refreshing-the-status)
 
-* [Create a custom filter to clean data.](2.1-Creating-a-custom-modifier-to-alter-data)
-* [Prompt the user for information.](3.1-Prompting-the-user-for-information)
+* [Create a custom property to configure workflows](2.1-Creating-a-custom-property-to-configure-workflows)
+* [Create a custom filter to clean data.](3.1-Creating-a-custom-modifier-to-alter-data)
+* [Prompt the user for information.](4.1-Prompting-the-user-for-information)
 
 Additional Information:
 
-* [Deprecate Workflows/Modifiers/UserPrompts](4.1-Deprecating-Workflows-Modifiers-UserPrompts)
-* [Marking additional classes for deserialization](4.2-Marking-additional-classes-for-deserialization)
+* [Deprecate Workflows/Modifiers/UserPrompts](5.1-Deprecating-Workflows-Modifiers-UserPrompts)
+* [Marking additional classes for deserialization](5.2-Marking-additional-classes-for-deserialization)
 
 
 # Additional Samples

@@ -6,15 +6,31 @@ Product documentation (not including the API) is available at: [FabSoft - Produc
 
 ## Getting Started
 
+**Requirements**
+
+* The FabSoft UPD requires Windows 8, 8.1, or 10.
+* The FabSoft UPD product requires an evaluation key or a license key.
+* The API requires that the FabSoft UPD product is installed on your system.
+
+
+***
+
 To begin using the API:
 1. A Visual Studio solution should be created. 
 2. Within the solution, a project of type **Class Library** should be added. 
 3. As the samples provided here are written in C#, C# would be recommended for simplicity. However, VB.NET could also be used.
 4. A reference must be added to the project to the file **"C:\Program Files\FabSoft-Driver\Driver_Service\Plugins\FsUpdApi.dll"**
 5. A new class can then be added to the project.
-6. Specify that the new class inherits the API's **BaseDeliveryWorkflow** class. 
-   * For example: `public class NewUpdPlugin : BaseDeliveryWorkflow`
-7. Begin configuring the required properties and methods to build the workflow. Refer the the detailed sections of the documentation for further details and examples.
+6. Add the `using` statements for the namespaces that will be used.
+   * `using XpsDriverWizard;`
+   * `using XpsDriverWizard.Wizard;`
+   * `using XpsDriverWizard.Wizard.Workflows_v1;`
+   * `using XpsDriverWizard.Wizard.Workflows_v1.Properties;`
+   * `using XpsDriverWizard.Wizard.Workflows_v1.Modifiers;`
+
+7. Specify that the new class inherits the API's **BaseDeliveryWorkflow** class. For example, if the new class is named `NewUpdPlugin`, the declaration would resemble:  
+   * `public class NewUpdPlugin : BaseDeliveryWorkflow`
+9. Begin configuring the required properties and methods to build the workflow. Refer the the detailed sections of the documentation for further details and examples.
 
 # API Samples
 

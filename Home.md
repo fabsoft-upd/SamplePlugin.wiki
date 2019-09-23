@@ -13,6 +13,7 @@ Product documentation (not including the API) is available at: [FabSoft - Produc
 * The FabSoft UPD product requires Windows 8, 8.1, or 10.
 * The FabSoft UPD product requires a free 60 day evaluation or a license code.
 
+
 ***
 
 To begin using the API:
@@ -37,7 +38,10 @@ To begin using the API:
 
 This documentation will cover some of the methods available in the API. Using these capabilities, the API will allow you to:
 
-**Note: All classes that implement a class from the API must be Serializable/Deserializable by the .NET XmlSerializer**
+**Notes:**
+* All classes that implement a class from the API must be Serializable/Deserializable by the .NET XmlSerializer
+* All classes that implement a class from the API will attempt to be loaded by the product automatically.
+  * Because of this, a single Class Library DLL can contain multiple implementations of the API.
 
 * [Create the properties available in the workflow.](1.1-Creating-the-properties-available-in-the-workflow)
 * [Submit the printed document to a back-end location/service.](1.2-Submitting-the-printed-document)

@@ -27,6 +27,7 @@ To begin using the API:
    * `using XpsDriverWizard.Wizard.Workflows_v1;`
    * `using XpsDriverWizard.Wizard.Workflows_v1.Properties;`
    * `using XpsDriverWizard.Wizard.Workflows_v1.Modifiers;`
+   * `using XpsDriverWizard.Wizard.Workflows_v1.UserPrompts;`
 
 7. Specify that the new class inherits the API's **BaseDeliveryWorkflow** class. For example, if the new class is named `NewUpdPlugin`, the declaration would resemble:  
    * `public class NewUpdPlugin : BaseDeliveryWorkflow`

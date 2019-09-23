@@ -4,10 +4,10 @@ The FabSoft Universal Printer Driver (UPD) allows plugins to control how documen
 
 This documentation will cover some of the methods available in the API. Using these capabilities, the API will allow you to:
 
-* [Create the properties available in the workflow.](Creating_the_properties_available_in_the_workflow)
-* [Create a custom filter to clean data.](Creating_a_custom_filter_to_clean_data)
-* [Submit the printed document to a back-end location/service.](Submitting_the_printed_document)
-* [Refresh the status (For scenarios where the status is not available at the time of submission).](Refreshing_the_status)
+* [Create the properties available in the workflow.](#Creating_the_properties_available_in_the_workflow)
+* [Create a custom filter to clean data.](#Creating_a_custom_filter_to_clean_data)
+* [Submit the printed document to a back-end location/service.](#Submitting_the_printed_document)
+* [Refresh the status (For scenarios where the status is not available at the time of submission).](#Refreshing_the_status)
 
 # API Samples
 

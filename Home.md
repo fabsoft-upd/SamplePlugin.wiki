@@ -20,7 +20,7 @@ To begin using the API:
 1. A Visual Studio solution should be created. 
 2. Within the solution, a project of type **Class Library** should be added. 
 3. As the samples provided here are written in C#, C# would be recommended for simplicity. However, VB.NET could also be used.
-4. A reference must be added to the project to the file **"C:\Program Files\FabSoft-Driver\Driver_Service\Plugins\FsUpdApi.dll"**
+4. A reference must be added to the project to the file **"C:\Program Files\FabSoft-Driver\Driver_Service\Plugins\FabSoftUpd.dll"**
 5. A new class can then be added to the project.
 6. Add the `using` statements for the namespaces that will be used.
    * `using XpsDriverWizard;`

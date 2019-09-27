@@ -38,9 +38,10 @@ To begin using the API:
 
 This documentation will cover some of the methods available in the API. Using these capabilities, the API will allow you to:
 
-* [Create the properties available in the workflow.](1.1-Creating-the-properties-available-in-the-workflow)
-* [Submit the printed document to a back-end location/service.](1.2-Submitting-the-printed-document)
-* [Refresh the status (For scenarios where the status is not available at the time of submission).](1.3-Refreshing-the-status)
+* [Specify the general workflow settings.](1.1-Specifying-the-general-workflow-settings)
+* [Create the properties available in the workflow.](1.2-Creating-the-properties-available-in-the-workflow)
+* [Submit the printed document to a back-end location/service.](1.3-Submitting-the-printed-document)
+* [Refresh the status (For scenarios where the status is not available at the time of submission).](1.4-Refreshing-the-status)
 
 * [Create a custom property to configure workflows](2.1-Creating-a-custom-property-to-configure-workflows)
 * [Create a custom filter to alter data.](3.1-Creating-a-custom-modifier-to-alter-data)

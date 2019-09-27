@@ -12,7 +12,7 @@ Product documentation (not including the API) is available at: [FabSoft - Produc
   * [FabSoft UPD Product Page and Download Link](https://www.fabsoft.com/Products/universal-print-driver.html)
 * The FabSoft UPD product requires Windows 8, 8.1, or 10.
 * The FabSoft UPD product requires a free 60 day evaluation or a license code.
-
+* Visual Studio must be run as an administrator. Otherwise, it may not have the required permissions to update the files in the FabSoft UPD Plugins folder. 
 
 ***
 

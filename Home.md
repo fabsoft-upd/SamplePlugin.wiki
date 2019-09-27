@@ -55,8 +55,8 @@ This documentation will cover some of the methods available in the API. Using th
 
 Additional Information:
 
-* [Deprecate Workflows/Modifiers/UserPrompts](5.1-Deprecating-Workflows-Modifiers-UserPrompts)
-* [Marking additional classes for deserialization](5.2-Marking-additional-classes-for-deserialization)
+* [How to deprecate Workflows/Modifiers/UserPrompts](5.1-Deprecating-Workflows-Modifiers-UserPrompts)
+* [How to include additional classes for deserialization](5.2-Marking-additional-classes-for-deserialization)
 
 
 # Additional Samples

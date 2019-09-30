@@ -17,13 +17,11 @@ Product documentation (not including the API) is available at: [FabSoft - Produc
 ***
 
 To begin using the API:
-1. A Visual Studio solution should be created. 
-2. Within the solution, a project of type **Class Library** should be added. 
-3. As the samples provided here are written in C#, C# would be recommended for simplicity. However, VB.NET could also be used.
-4. A reference must be added to the project to the file **"C:\Program Files\FabSoft-Driver\Driver_Service\Plugins\FabSoftUpd.dll"**
-5. Set the **Copy Local** property of the **FabSoftUpd.dll** reference to **False**.
-6. A new class can then be added to the project.
-7. Add the `using` statements for the namespaces that will be used.
+1. Create a project of type **Class Library**. C# is recommended for simplicity, as the samples provided here are written in C#. However, VB.NET could also be used.
+2. Under your project, add a reference to the file **"C:\Program Files\FabSoft-Driver\Driver_Service\Plugins\FabSoftUpd.dll"**
+3. Set the **Copy Local** property of the **FabSoftUpd.dll** reference to **False**.
+4. Add a new class to the project.
+5. Add the import statements for the namespaces that will be used.
    * `using XpsDriverWizard;`
    * `using XpsDriverWizard.Wizard;`
    * `using XpsDriverWizard.Wizard.Workflows_v1;`
@@ -31,9 +29,9 @@ To begin using the API:
    * `using XpsDriverWizard.Wizard.Workflows_v1.Modifiers;`
    * `using XpsDriverWizard.Wizard.Workflows_v1.UserPrompts;`
 
-8. Specify that the new class inherits the API's **BaseDeliveryWorkflow** class. For example, if the new class is named `NewUpdPlugin`, the declaration would resemble:  
+6. Specify that the new class inherits the API's **BaseDeliveryWorkflow** class. For example, if the new class is named `NewUpdPlugin`, the declaration would resemble:  
    * `public class NewUpdPlugin : BaseDeliveryWorkflow`
-9. Begin configuring the required properties and methods to build the workflow. Refer the the detailed sections of the documentation for further details and examples.
+7. Begin configuring the required properties and methods to build the workflow. Refer the the detailed sections of the documentation for further details and examples.
 
 # API Samples
 

@@ -2,14 +2,14 @@
 
 The FabSoft Desktop Automation Driver (DAD) API allows plugins to control how documents are delivered. In addition to providing the ability to intelligently route the document, methods are available to prompt the user for details, retrieve data from back-end systems, and update statuses repeatedly. Combining these features provide a user-friendly experience that is capable of simplifying complex tasks with great accuracy.
 
-Product documentation (not including the API) is available at: [FabSoft - Products - User Printing](https://www.fabsoft.com/Products/universal-print-driver.html) and [FabSoft Desktop Automation Driver Wiki](http://wiki.fabsoft.com/index.php?title=FabSoft_Universal_Printer_Driver)
+Product documentation (not including the API) is available at: [FabSoft - Products - User Printing](https://www.fabsoft.com/document-capture/) and [FabSoft Desktop Automation Driver Wiki](http://wiki.fabsoft.com/index.php?title=FabSoft_Universal_Printer_Driver)
 
 ## Getting Started
 
 **Requirements**
 
 * The API requires that the FabSoft DAD product is installed on your system. 
-  * [FabSoft DAD Product Page and Download Link](https://www.fabsoft.com/document-capture/)
+  * [FabSoft DAD Product Page](https://www.fabsoft.com/document-capture/) and [Download Link](https://www.fabsoft.com/portal/customers-and-orders/downloads/)
 * The FabSoft DAD product requires Windows 8, 8.1, or 10.
 * The FabSoft DAD product requires a free 60 day evaluation or a license code.
 * <img src="images/warning_b_64.png" width="16" height="16"> Visual Studio must be run as an administrator with elevated rights. Otherwise, it may not have the required permissions to update the files in the FabSoft DAD Plugins folder. To launch it with elevated rights, right click on the Visual Studio shortcut, and select **Run as Administrator**.

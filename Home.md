@@ -59,4 +59,4 @@ Additional Information:
 
 
 # Additional Samples
-Additional templates and working samples can be found at: [FabSoft Universal Printer Driver Repositories](https://github.com/fabsoft-upd/)
+Additional templates and working samples can be found at: [FabSoft Desktop Automation Driver Repositories](https://github.com/fabsoft-upd/)

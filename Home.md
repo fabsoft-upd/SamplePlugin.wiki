@@ -22,12 +22,12 @@ To begin using the API:
 3. Set the **Copy Local** property of the **FabSoftUpd.dll** reference to **False**.
 4. Add a new class to the project.
 5. Add the import statements for the namespaces that will be used.
-   * `using XpsDriverWizard;`
-   * `using XpsDriverWizard.Wizard;`
-   * `using XpsDriverWizard.Wizard.Workflows_v1;`
-   * `using XpsDriverWizard.Wizard.Workflows_v1.Properties;`
-   * `using XpsDriverWizard.Wizard.Workflows_v1.Modifiers;`
-   * `using XpsDriverWizard.Wizard.Workflows_v1.UserPrompts;`
+   * `using FabSoftUpd;`
+   * `using FabSoftUpd.Wizard;`
+   * `using FabSoftUpd.Wizard.Workflows_v1;`
+   * `using FabSoftUpd.Wizard.Workflows_v1.Properties;`
+   * `using FabSoftUpd.Wizard.Workflows_v1.Modifiers;`
+   * `using FabSoftUpd.Wizard.Workflows_v1.UserPrompts;`
 
 6. Specify that the new class inherits the API's **BaseDeliveryWorkflow** class. For example, if the new class is named `NewUpdPlugin`, the declaration would resemble:  
    * `public class NewUpdPlugin : BaseDeliveryWorkflow`

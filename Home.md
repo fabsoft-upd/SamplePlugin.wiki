@@ -18,7 +18,7 @@ Product documentation (not including the API) is available at: [FabSoft - Produc
 
 To begin using the API:
 1. Create a project of type **Class Library**. C# is recommended for simplicity, as the samples provided here are written in C#. However, VB.NET could also be used.
-2. Under your project, add a reference to the file **"C:\Program Files\FabSoft-Driver\Driver_Service\Plugins\FabSoftUpd.dll"**
+2. Under your project, add a reference to the file **"C:\Program Files\FabSoft Desktop Automation Driver\Driver Service\Plugins\FabSoftUpd.dll"**
 3. Set the **Copy Local** property of the **FabSoftUpd.dll** reference to **False**.
 4. Add a new class to the project.
 5. Add the import statements for the namespaces that will be used.

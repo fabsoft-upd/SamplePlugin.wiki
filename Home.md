@@ -10,7 +10,7 @@ Product documentation (not including the API) is available at: [FabSoft - Produc
 
 * The API requires that the FabSoft DAD product is installed on your system. 
   * [FabSoft DAD Product Page](https://www.fabsoft.com/document-capture/) and [Download Link](https://www.fabsoft.com/portal/customers-and-orders/downloads/)
-* The FabSoft DAD product requires Windows 8, 8.1, or 10.
+* The FabSoft DAD product requires Windows 8, 8.1, 10, or 11.
 * The FabSoft DAD product requires a free 60 day evaluation or a license code.
 * <img src="images/warning_b_64.png" width="16" height="16"> Visual Studio must be run as an administrator with elevated rights. Otherwise, it may not have the required permissions to update the files in the FabSoft DAD Plugins folder. To launch it with elevated rights, right click on the Visual Studio shortcut, and select **Run as Administrator**.
 

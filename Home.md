@@ -31,7 +31,7 @@ To begin using the API:
 
 6. Specify that the new class inherits the API's **BaseDeliveryWorkflow** class. For example, if the new class is named `NewUpdPlugin`, the declaration would resemble:  
    * `public class NewUpdPlugin : BaseDeliveryWorkflow`
-7. Begin configuring the required properties and methods to build the workflow. Refer the the detailed sections of the documentation for further details and examples.
+7. Begin configuring the required properties and methods to build the workflow. Refer to the detailed sections of the documentation for further details and examples.
 
 # API Samples
 
